@@ -1,6 +1,51 @@
 ---
 title: Conference Presentations
 presentations:
+  - title: 'Multivariate Quadratic Maps as Finite Dynamical Systems: Diversity and Structure of Their Functional Graphs'
+    authors:
+      - Hinata Tokuda
+      - Kosuke Sakata
+      - Yusuke Aikawa
+      - Tsuyoshi Takagi
+    conference: 'The 21st International Workshop on Security'
+    date: '2026.11'
+    location: 'National Museum of Nature and Science, Tokyo, Japan'
+    type: ポスター発表
+    links:
+      - label: HP
+        url: https://www.iwsec.org/2026/index.html
+        
+  - title: '化学物質の環境分解性を予測する記述子の探索'
+    authors:
+      - 佐藤寛子
+      - 山本博志
+      - 岩田覚
+      - 徳田陽向
+      - Juerg Hutter
+      - Yaochun Yu
+      - Kathrin Fenner
+    conference: '第49回ケモインフォマティクス討論会 (2026)'
+    date: '2026.11'
+    location: '奈良県コンベンションセンター　天平ホール'
+    type: 口頭発表
+    links:
+      - label: 研究会HP
+        url: https://sites.google.com/view/chemoinfo2026/
+
+  - title: '有限体上の多変数二次多項式写像のfunctional graphについて'
+    authors:
+      - 德田陽向
+      - 坂田康亮
+      - 相川勇輔
+      - 高木剛
+    conference: '異分野異業種研究交流会2026'
+    date: '2026.10'
+    location: '東京大学駒場キャンパスI'
+    type: ポスター発表
+    links:
+      - label: 研究会HP
+        url: https://jsiam.org/jsiam_archive/kr/career2026/
+
   - title: 'Two Techniques for Multi-player Games: Lightweight Value Training and Collusion-Aware Monte Carlo Tree Search for Blokus'
     authors:
       - 德田陽向
